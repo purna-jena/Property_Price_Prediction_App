@@ -1,7 +1,8 @@
 ipykernel
 pandas
+numpy==2.5.5
 matplotlib
-scikit-learn
+scikit-learn==1.9.1
 streamlit
 statsmodels
 seaborn
@@ -11,3 +12,5 @@ xgboost
 catboost
 lightgbm
 geopy
+scipy==1.18.1
+joblib==1.6.0
