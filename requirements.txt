@@ -1,0 +1,13 @@
+ipykernel
+pandas
+matplotlib
+scikit-learn
+streamlit
+statsmodels
+seaborn
+plotly
+missingno
+xgboost
+catboost
+lightgbm
+geopy
